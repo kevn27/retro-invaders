@@ -1,0 +1,6 @@
+# local save state
+hiscore.txt
+
+# python
+__pycache__/
+*.py[cod]
